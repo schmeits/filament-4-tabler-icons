@@ -2,6 +2,11 @@
 
 All notable changes to `filament-4-tabler-icons` will be documented in this file.
 
+## Unreleased - 2026-12-14
+
+- Enum regenerated from blade-tabler-icons 3.57.0 (308 new icons). The CI test that checks the enum against the installed icon set failed on prefer-stable because upstream had grown.
+- Requires `secondnetwork/blade-tabler-icons` 3.57 or higher, the version the enum is generated from.
+
 ## 1.1.0 - 2026-10-13
 
 ### Added
